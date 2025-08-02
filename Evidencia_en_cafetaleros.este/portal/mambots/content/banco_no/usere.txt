@@ -1,0 +1,17 @@
+--datos capturados de los usuarios que ingresaron al sitio falso... 
+
+2009/12/23, 10:05 am
+usuario: aaaa, 
+clave:1111, 
+cuenta: 1111
+ip: 10.1.95.25
+-----------------------------------
+2009/12/23, 11:13am
+usuario: bbbb, 
+clave: 2222, 
+cuenta: 2222
+ip: 10.1.95.225
+-----------------------------------
+.....
+.....
+.....
